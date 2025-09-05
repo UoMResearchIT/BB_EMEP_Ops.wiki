@@ -16,7 +16,7 @@ The working space inputs have been setup in `/mnt/eps01-rds/turing_air_health/Op
 ## ERA5
 
 This needs:
-1. CDS API key
+1. CDS API key (follow instructions here: https://cds.climate.copernicus.eu/how-to-api)
 2. CDS-API python package (via conda)
 
 ## WPS

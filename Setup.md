@@ -45,3 +45,8 @@ This needs:
 
 # Conda Package Installation
 
+1. Change to the Conda environment directory:
+   * `cd /mnt/eps01-rds/turing_air_health/Operational_Inputs/EMEP_Workflow_Ops_Inputs/CondaEnvironments`
+2. Install environments:
+   * `conda env create --file env-cdsapi.yml`
+   * `conda env create --file env-wrfpython.yml`

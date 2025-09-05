@@ -1,11 +1,9 @@
-# Setup
-
-## Code Repositories
+# Code Repositories
 
 - Workflow Setup and Submission Scripts: https://github.com/UoMResearchIT/BB_EMEP_Ops
 - Working Space Input Archive: https://github.com/UoMResearchIT/EMEP-Workflow-Ops-Inputs
 
-## Existing Working Space
+# Existing Working Space
 
 An operational space on CSF3 has been setup in `/mnt/eps01-rds/turing_air_health`.
 
@@ -13,32 +11,35 @@ The workflow setup scripts are in `/mnt/eps01-rds/turing_air_health/BB_EMEP_Ops_
 
 The working space inputs have been setup in `/mnt/eps01-rds/turing_air_health/Operational_Inputs/EMEP_Workflow_Ops_Inputs`.
 
-## Dependencies & Installation
+# Dependencies & Installation
 
-### ERA5
+## ERA5
 
 This needs:
 1. CDS API key
 2. CDS-API python package (via conda)
 
-### WPS
+## WPS
 
 This needs:
 1. WPS binaries
 2. WPS input library
 
-### WRF
+## WRF
 
 This needs:
 1. WRF, REAL, NDOWN binaries
 
-### EMEP
+## EMEP
 
 This needs:
 1. EMEP binary
 2. EMEP input library
 
-### Post Processing
+## Post Processing
 
 This needs:
 1. WRF-Python python package (via conda)
+
+# Conda Package Installation
+

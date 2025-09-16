@@ -1,4 +1,5 @@
-# Quick Start
+This page describes how to work with the existing instance of the tooling that has been setup on the CSF3 for running 'EMEP for AI' workflows.
+
 
 To setup a model run:
 1. Change directory to the operational scripts
@@ -39,3 +40,5 @@ output_day=1
    * `bash RUN_submit_batch_STEP_6.sh`
 6. Wait
    * `squeue` will display the queued jobs
+
+Once all the tasks have run, the final output data will be stored in the directory `/mnt/eps01-rds/turing_air_health/NVIDIA_Data`.

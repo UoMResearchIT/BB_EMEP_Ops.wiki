@@ -125,6 +125,12 @@ This will create the files `geo_em.d01.nc`, `geo_em.d02.nc`, etc.
 
 ## EMEP Input Library
 
+Download the `catalog.py` script from EMEP github repository, and follow instructions to download your input dataset of choice.
+
 ### NAEI Emissions
 
+NAEI emissions will need to be turned into netcdf data format, and stored within the EMEP input library in the `NAEI_raw_labeled` directory.
+
 ### Topography Files
+
+Topographic data is taken from the WRF model domain. This should be stored in a netcdf file, as the variable `topography`, that will have a name such as `topoWRFUoM_UK_3km_d01`. This can be done using the script https://github.com/UoMResearchIT/EMEP_Operational_Scripts/blob/develop/operational_scripts/input_preparation/WRF_topography_for_EMEP/create_topography_file.py

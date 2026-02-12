@@ -1,3 +1,9 @@
+## Starting the Workflow
+
+Run the workflow setup and submission scripts. Make sure to note the JOBID's which are listed as the slurm tasks are submitted - you might need these for troubleshooting later.
+
+All the slurm batch scripts for the workflow will be stored in the operational directories of the different task groups (`download_ERA5`, `WPS_Operations`, `WRF_Operations`, `EMEP_Operations`, and `Data_Extraction`). Log files from each batch job will be saved in the same place.
+
 ## Checking Task progress
 
 Queued and currently running jobs can be seen simply using the `squeue` command. The output will have this form:

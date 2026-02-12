@@ -7,7 +7,7 @@ Queued and currently running jobs can be seen simply using the `squeue` command.
        11353033 0.0000008 serial       DATA-3km-JulyAu mbessdl2 PD 10/02/26 13:02 N/A            0:00       1-00:00:00      1     1 (Dependency)
 ```
 
-The status of finished jobs can be checked using the command `sacct -j <JOBID>`. This will return output in the form:
+More details for running and finished jobs can be found using the `sacct` command. By default this will show your last couple of jobs, but if you know the JOBID of earlier jobs you can use this to check the status of specific finished jobs, using the command `sacct -j <JOBID>`. This will return output in the form:
 ```
                JobID    JobName      User    Account               Start    Elapsed     AveCPU     MinCPU   TotalCPU Allo   NTasks      NCPUS     MaxRSS      State              NodeList 
 -------------------- ---------- --------- ---------- ------------------- ---------- ---------- ---------- ---------- ---- -------- ---------- ---------- ---------- --------------------- 
@@ -19,9 +19,9 @@ The status of finished jobs can be checked using the command `sacct -j <JOBID>`.
 
 ### Spotting Problems
 
-If a job fails the job after that will be blocked (status `PD`) with the reason `DependencyNeverSatisified`.
+If a job fails then the job after that will be blocked (status `PD`) with the reason `DependencyNeverSatisified` (this will be visible using `squeue`).
 
-You will need to check the job before that (using `sacct -j <JOBID>`) to see why the job failed. Common reasons include running out of disk space or compute time.
+You will need to check the failed job (find this using `sacct -j <JOBID>`) to see what the problem was. Common reasons include running out of disk space or compute time. Job logs should be available in the same location as the batch scripts, and will be called `slurm-<JOBID>.out`.
 
 
 ## Restarting the workflow
@@ -56,3 +56,13 @@ scontrol update job 11353033 dependency=aftercorr:11390854
        11353033 0.0000008 serial       DATA-3km-JulyAu mbessdl2 PD 10/02/26 13:02 N/A            0:00       1-00:00:00      1     1 (Dependency)
 
 ```
+
+### Restarting EMEP jobs
+
+EMEP is configured to not over-write existing output files. So if you need to rerun an EMEP job you will need to delete any existing output files before you do this. EMEP output files are called `EMEP_OUT_<date>.nc`.
+
+For the outer (EMEP) domain these are in the location: `EMEP_domain/domain1_output`.
+
+For the 45km UK domain these are in the location: `UK_45km_domain/domain2_output`.
+
+For the 3km UK domain these are in the location: `UK_3km_domain/domain3_output/`.

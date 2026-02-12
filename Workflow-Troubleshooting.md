@@ -61,8 +61,8 @@ scontrol update job 11353033 dependency=aftercorr:11390854
 
 EMEP is configured to not over-write existing output files. So if you need to rerun an EMEP job you will need to delete any existing output files before you do this. EMEP output files are called `EMEP_OUT_<date>.nc`.
 
-For the outer (EMEP) domain these are in the location: `EMEP_domain/domain1_output`.
+For the outer (EMEP) domain these are in the location: `EMEP_domain/domain1_output/`.
 
-For the 45km UK domain these are in the location: `UK_45km_domain/domain2_output`.
+For the 45km UK domain these are in the location: `UK_45km_domain/domain2_output/`.
 
 For the 3km UK domain these are in the location: `UK_3km_domain/domain3_output/`.
